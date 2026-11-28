@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tenedor y cuchillo estilizados -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M40,30h3v16h2V30h3v16h2V30h3v20c0,3.3 -2.2,6 -5,6.7V78h-6V56.7c-2.8,-0.7 -5,-3.4 -5,-6.7V30z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M64,30c5,0 8,6 8,16v12h-4v20h-6V30h2z" />
+</vector>
